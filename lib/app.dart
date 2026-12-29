@@ -22,6 +22,7 @@ class AppStateController extends ChangeNotifier {
 
   AssistantId _activeId = AssistantId.jarvis;
   AiMode _aiMode = AiMode.hybrid;
+  AiMode get aiMode => _aiMode;
 
   String backendUrl = AppConfig.defaultBackendUrl;
   bool backendOnline = false;
