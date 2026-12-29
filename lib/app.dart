@@ -67,7 +67,7 @@ class AppStateController extends ChangeNotifier {
 
   List<ChatMessage> get currentHistory => histories[_activeId] ?? const [];
 
-  List> get availableVoices => _voice.availableVoices;
+  List<dynamic> get availableVoices => _voice.availableVoices;
 
   Future<void> init() async {
     await _voice.init();
