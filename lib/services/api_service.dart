@@ -89,8 +89,7 @@ class ApiService {
     );
   }
 
-  Future> testEndpoint({
-
+  Future(Map(String, dynamic)) testEndpoint({
 
     required String backendUrl,
     required bool isCloud,
