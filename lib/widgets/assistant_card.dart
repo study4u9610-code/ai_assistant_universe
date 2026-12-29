@@ -28,7 +28,7 @@ class AssistantCard extends StatelessWidget {
           color: palette.surface,
           borderRadius: BorderRadius.circular(16),
           border: Border.all(
-            color: selected ? palette.accent : palette.primary.withValues(alpha: 0.35),
+            color: selected ? palette.accent : palette.primary.withOpacity(0.35),
             width: selected ? 2 : 1,
           ),
         ),
