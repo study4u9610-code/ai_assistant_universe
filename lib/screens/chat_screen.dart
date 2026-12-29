@@ -57,12 +57,12 @@ class _ChatScreenState extends State<ChatScreen> {
                     constraints: const BoxConstraints(maxWidth: 320),
                     decoration: BoxDecoration(
                       color: isUser
-                          ? palette.primary.withValues(alpha: 0.35)
+                          ? palette.primary.withOpacity(0.35)
                           : palette.surface,
                       borderRadius: BorderRadius.circular(14),
                       border: Border.all(
                         color: isUser
-                            ? palette.accent.withValues(alpha: 0.5)
+                            ? palette.accent.withOpacity(0.5)
                             : Colors.white12,
                       ),
                     ),
