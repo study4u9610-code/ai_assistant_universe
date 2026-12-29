@@ -75,15 +75,15 @@ class _VoiceVisualizerState extends State<VoiceVisualizer>
                   shape: BoxShape.circle,
                   gradient: RadialGradient(
                     colors: [
-                      widget.primary.withValues(alpha: 0.25),
-                      activeColor.withValues(alpha: 0.08),
+                      widget.primary.withOpacity(0.25),
+                      activeColor.withOpacity(0.08),
                       Colors.transparent,
                     ],
                   ),
                   border: Border.all(color: activeColor, width: 2.5),
                   boxShadow: [
                     BoxShadow(
-                      color: activeColor.withValues(alpha: 0.35),
+                      color: activeColor.withOpacity(0.35),
                       blurRadius: 26,
                       spreadRadius: 3,
                     ),
