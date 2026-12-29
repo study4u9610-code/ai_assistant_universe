@@ -89,8 +89,7 @@ class ApiService {
     );
   }
 
-  Future(Map(String, dynamic)) testEndpoint({
-
+  Future<Map<String, dynamic> testEndpoint({
     required String backendUrl,
     required bool isCloud,
     required String baseUrl,
@@ -105,15 +104,4 @@ class ApiService {
           headers: {'Content-Type': 'application/json'},
           body: jsonEncode({
             'base_url': baseUrl,
-            'model': model,
-            if (isCloud && apiKey != null && apiKey.isNotEmpty) 'api_key': apiKey,
-            'timeout_seconds': 10.0,
-          }),
-        )
-        .timeout(const Duration(seconds: 15));
 
-    return jsonDecode(resp.body) as Map<String, dynamic>;
-  }
-
-  String _normalize(String url) => url.trim().replaceAll(RegExp(r'/+$'), '');
-}
