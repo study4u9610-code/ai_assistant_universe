@@ -3,7 +3,7 @@ import '../models/assistant_model.dart';
 
 class AssistantVoiceService {
   final FlutterTts _tts = FlutterTts();
-  List> availableVoices = [];
+  List<dynamic> availableVoices = [];
 
   Future<void> init() async {
     await _tts.awaitSpeakCompletion(true);
